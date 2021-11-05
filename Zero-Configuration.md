@@ -33,7 +33,6 @@ In primii ani ai Internet-ului, numarul de adrese utilizate era destul de restra
 
 In structura sa interna, DNS foloseste o structura arborescenta pentru o gasire mai rapida.
 
-***
 
 # **mDNS (Multicast DNS)**
 
@@ -46,6 +45,7 @@ Un multicast este o formă unică de comunicare prin care un mesaj individual es
 mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de gazdă cu alte domenii de nivel superior (TLD) – cum ar fi .ro sau .com – nu sunt procesate de mDNS. Prin urmare, adresele web nu pot fi rezolvate în acest mod.
 
 ![mDNS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAla_Al-Fuqaha%2Fpublication%2F279177017%2Ffigure%2Fdownload%2Ffig2%2FAS%3A294441295335425%401447211683432%2FRequest-Response-in-mDNS-protocol.png&f=1&nofb=1)
+
 
 # **DNS-SD**
 
