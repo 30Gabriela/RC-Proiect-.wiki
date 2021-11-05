@@ -22,7 +22,7 @@ Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calc
 
    DNS-SD este folosit pentru a descoperi serviciile oferite de alte dispozitive din retea .
 
-***
+
 # DNS - Domain Name System
 
 Sistemul de nume de domeniu (DNS) este un sistem ierarhic si descentralizat pentru dispozitive, servicii sau alte resurse conectate la Internet sau la o retea privata(locala). Acesta asociaza fiecarei adrese IP un nume pentru a fi mai usor utilizate de catre utilizator. De fiecare data cand noi introducem in bara de cautare "www.google.com" de exemplu, DNS este cel care se ocupa de convertirea numelui in adresa specifica.
@@ -47,5 +47,16 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ![mDNS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAla_Al-Fuqaha%2Fpublication%2F279177017%2Ffigure%2Fdownload%2Ffig2%2FAS%3A294441295335425%401447211683432%2FRequest-Response-in-mDNS-protocol.png&f=1&nofb=1)
 
-***
+# DNS-SD 
+
+DNS-SD permite clienților să descopere o listă numită de instanțe de servicii și să rezolve aceste servicii în nume de gazdă folosind interogări DNS standard. Daca pentru mDNS intrebarea potrivita ar fi "cine" are numele x, pentru DNS-SD intrebarea ar fi "ce" servicii ofera x.
+Descoperire servicii prin DNS (DNS-SD) este un mod de a folosi standardul DNS de programare a interfețelor, serverelor, și a pachetelor de formare pentru a căuta servicii în rețea, doar ca la noi totul se rezuma in domeniul local.
+
+Cerințele de descoperire a serviciilor includ capacitatea clienților de a gasi servicii fără a fi nevoie de o configurare prealabilă sau de a fi prezent vreun server de „descoperire a serviciului”. Interogările sunt trimise prin multicast de către clienți pentru a descoperi serverele din rețea. Răspunsurile trebuie să fie rapide (adică, după o întârziere acceptabil de scurtă după emiterea unei cereri). Protocolul de descoperire a serviciului nu trebuie să provoace comportamente nescalabile (acesta este un risc real, deoarece multe protocoale existente de descoperire a serviciilor necesită o cantitate excesivă de resurse de rețea).
+
+Exemplu de utilizare a protocolului:
+-o imprimanta poate transmite ca are servicii de printare disponibile. Un dispozitiv poate face o cerere pentru a gasi un serviciu de acest tip si astfel prin intermediul DNS-SD va primi o lista cu sistemele care sunt capabile sa ofere acel serviciu, avand optiunea de a se conecta automat la acestea fara o configurare manuala.
+
+![](https://images-ext-1.discordapp.net/external/mmv5ofARUfe2U_rWYhK4sLGq9e_ei5SiGin7xK5Q23o/https/www.researchgate.net/profile/Ala-Al-Fuqaha/publication/279177017/figure/fig3/AS%3A294441295335426%401447211683468/Discovering-print-service-by-DNS-SD.png)
+
 
