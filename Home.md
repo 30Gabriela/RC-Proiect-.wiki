@@ -1,6 +1,6 @@
 Documentatie
 ***
-**La ce se refera ZeroConfiguration?**
+**La ce se refera Zero-Configuration?**
 
 Zero-configuration este un set de tehnologii care creaza in mod automat o retea de dispozitive bazata pe TCP/IP cand acestea sunt interconectate. Aceasta	nu presupune interventia manuala a unui operator sau existenta unui server special care nu exista fizic in spatiul retelei locale.
 
