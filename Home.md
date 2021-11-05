@@ -53,10 +53,63 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ***
 
-**DNS-SD**
+##DNS-SD (DNS Service Discovery)
+
+DNS-SD permite clienților să descopere o listă numită de instanțe de servicii și să rezolve aceste servicii în nume de gazdă folosind interogări DNS standard. Daca pentru mDNS intrebarea potrivita ar fi "cine" are numele x, pentru DNS-SD intrebarea ar fi "ce" servicii ofera x.
+Descoperire servicii prin DNS (DNS-SD) este un mod de a folosi standardul DNS de programare a interfețelor, serverelor, și a pachetelor de formare pentru a căuta servicii în rețea, doar ca la noi totul se rezuma in domeniul local.
+
+Cerințele de descoperire a serviciilor includ capacitatea clienților de a gasi servicii fără a fi nevoie de o configurare prealabilă sau de a fi prezent vreun server de „descoperire a serviciului”. Interogările sunt trimise prin multicast de către clienți pentru a descoperi serverele din rețea. Răspunsurile trebuie să fie rapide (adică, după o întârziere acceptabil de scurtă după emiterea unei cereri). Protocolul de descoperire a serviciului nu trebuie să provoace comportamente nescalabile (acesta este un risc real, deoarece multe protocoale existente de descoperire a serviciilor necesită o cantitate excesivă de resurse de rețea).
+
+Exemplu de utilizare a protocolului:
+-o imprimanta poate transmite ca are servicii de printare disponibile. Un dispozitiv poate face o cerere pentru a gasi un serviciu de acest tip si astfel prin intermediul DNS-SD va primi o lista cu sistemele care sunt capabile sa ofere acel serviciu, avand optiunea de a se conecta automat la acestea fara o configurare manuala.
+
+![](https://images-ext-1.discordapp.net/external/mmv5ofARUfe2U_rWYhK4sLGq9e_ei5SiGin7xK5Q23o/https/www.researchgate.net/profile/Ala-Al-Fuqaha/publication/279177017/figure/fig3/AS%3A294441295335426%401447211683468/Discovering-print-service-by-DNS-SD.png)
 
 
+***
+
+SRV - (Service Record)
+
+O inregistrare SRV (SRV record) este o specificatie a datelor din DNS care defineste locatia, adică numele gazdei și numărul portului pentru serviciile specificate.
+
+O intrare de tip SRV are forma:
+
+_service._proto.name. ttl IN SRV priority weight port target.
+
+service: numele serviciului dorit.
+proto: protocolul de transport pentru serviciul dorit; de obicei este TCP sau UDP.
+name: numele de domeniu unde această intrare este validă.
+ttl: câmp standard DNS time to live.
+IN: câmp standard DNS class (este mereu IN).
+SRV: tipul intrării (este mereu SRV).
+priority: prioritatea gazdei țintă, valoare mai mică înseamnă prioritate mai ridicată.
+weight: o valoare relativă pentru intrarile cu aceeași prioritate, o valoare mai mare în acest câmp reprezintă o șansă mai mare de a fi aleasă.
+port: portul TCP sau UDP unde serviciul va fi găsit.
+target: numele de gazdă al dispozitivului ce pune la dispoziție acel serviciu.
+
+Exemple de inregistrari SRV:
+_sip._tcp.example.com.   3600 IN    SRV 10       60     5060 bigbox.example.com.
+_sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.com.
 
 
+***
+Implementări cunoscute pentru ZeroConfiguration
+
+Bonjour - Aplicație implementată de Apple ce realizează descoperire de servicii, asignare de adrese. Aceasta localizează dispozitive precum imprimante, calculatoare, și serviciile oferite de acestea într-o rețea locala folosind intrări de tip SRV specifice mDNS.
+
+Avahi - reprezintă o implementare folosită pe sistemele de operare Linux. Avahi este preinstalat pe majoritatea sistemelor Linux și folosește mDNS și DNS-SD.
+
+Implementarea curenta de Windows 10 are suport nativ pentru mDNS si DNS-SD.
 
 
+***
+
+**Bibliografie: **
+
+https://en.wikipedia.org/wiki/Zero-configuration_networking
+https://www.cloudflare.com/learning/dns/what-is-dns/
+https://web.archive.org/web/20160103040954/http://www.isoc.org/inet2000/cdproceedings/3c/3c_3.htm#s15
+https://www.ionos.com/digitalguide/server/know-how/multicast-dns/
+https://support.dnsimple.com/articles/srv-record/
+https://www.oreilly.com/library/view/zero-configuration-networking/0596101007/ch01.html
+https://www.ibm.com/docs/en/snips/4.6.0?topic=networking-what-is-zero-configuration
