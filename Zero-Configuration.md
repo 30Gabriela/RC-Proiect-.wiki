@@ -47,7 +47,7 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ![mDNS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAla_Al-Fuqaha%2Fpublication%2F279177017%2Ffigure%2Fdownload%2Ffig2%2FAS%3A294441295335425%401447211683432%2FRequest-Response-in-mDNS-protocol.png&f=1&nofb=1)
 
-# **DNS-SD **
+# **DNS-SD**
 
 DNS-SD permite clienților să descopere o listă numită de instanțe de servicii și să rezolve aceste servicii în nume de gazdă folosind interogări DNS standard. Daca pentru mDNS intrebarea potrivita ar fi "cine" are numele x, pentru DNS-SD intrebarea ar fi "ce" servicii ofera x.
 Descoperire servicii prin DNS (DNS-SD) este un mod de a folosi standardul DNS de programare a interfețelor, serverelor, și a pachetelor de formare pentru a căuta servicii în rețea, doar ca la noi totul se rezuma in domeniul local.
