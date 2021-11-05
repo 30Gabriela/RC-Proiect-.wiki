@@ -81,6 +81,7 @@ target: numele de gazdă al dispozitivului ce pune la dispoziție acel serviciu.
 
 Exemple de inregistrari SRV:
 _sip._tcp.example.com.   3600 IN    SRV 10       60     5060 bigbox.example.com.
+
 _sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.com.
 
 
