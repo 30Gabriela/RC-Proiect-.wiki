@@ -21,3 +21,14 @@ Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calc
 3. Localizarea automata a serviciilor de retea(ex. printing devices) prin DNS-SD(DNS Service Discovery)
 
    DNS-SD este folosit pentru a descoperi serviciile oferite de alte dispozitive din retea .
+
+***
+# DNS - Domain Name System
+
+Sistemul de nume de domeniu (DNS) este un sistem ierarhic si descentralizat pentru dispozitive, servicii sau alte resurse conectate la Internet sau la o retea privata(locala). Acesta asociaza fiecarei adrese IP un nume pentru a fi mai usor utilizate de catre utilizator. De fiecare data cand noi introducem in bara de cautare "www.google.com" de exemplu, DNS este cel care se ocupa de convertirea numelui in adresa specifica.
+
+In primii ani ai Internet-ului, numarul de adrese utilizate era destul de restrans, oamenii le puteau utiliza direct, insa odata cu cresterea numarului de utilizatori a crescut si numarul de adrese folosite. Drept consecinta, nu mai era posibil pentru utilizator sa retina adrese IP. In 1983, Paul Mockapetris, un cercetator american, a introdus ideea de DNS, standard pe care il folosim si in zilele noastre. 
+
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.CJAr1gXG9myjSU_U458iZQHaFm%26pid%3DApi&f=1)
+
+In structura sa interna, DNS foloseste o structura arborescenta pentru o gasire mai rapida.
