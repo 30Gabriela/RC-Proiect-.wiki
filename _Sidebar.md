@@ -1,4 +1,4 @@
-1. [Zero-Configuration](https://github.com/30Gabriela/RC-Proiect-/wiki#-La ce se refera ZeroConfiguration?)
+1. [Zero-Configuration](https://github.com/30Gabriela/RC-Proiect-/wiki#-la-ce-se-refera-ZeroConfiguration?)
 2. Zero-configuration si cele 3 tehnologii necesare
 3. DNS
 4. mDNS
