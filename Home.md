@@ -10,7 +10,7 @@ Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calc
 
 ***
 
-**Aplcatia are la baza 3 mari tehnologii:**
+**Aplicatia are la baza 3 mari tehnologii:**
 1. asignarea automata de adrese de retea pentru dispozitive(ceea ce elimină nevoia configurării serverului DHCP)
 
 Mecanismul primar utilizat pentru alocarea adreselor IP se bazeaza pe DHCP(dynamic host configuration protocol). Acest protocol a fost proiectat pentru a permite gazdelor sa gaseasca server-ul DHCP care va  furniza configurarile de retea necesare. Pentru a scapa de aceasta limitare (server-ul DHCP) se foloseste un sistem de auto-configurarea de adrese  care asigneaza un IP din spatiul de adrese 169.254.0.0/16. Inainte de asignarea adresei IP se va face o verificare ca aceasta sa nu existe deja in spatiul local.
