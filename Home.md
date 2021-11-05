@@ -1,6 +1,6 @@
 Documentatie
 ***
-#**La ce se refera Zero-Configuration?**
+##**La ce se refera Zero-Configuration?**
 
 Zero-configuration este un set de tehnologii care creaza in mod automat o retea de dispozitive bazata pe TCP/IP cand acestea sunt interconectate. Aceasta	nu presupune interventia manuala a unui operator sau existenta unui server special care nu exista fizic in spatiul retelei locale.
 
@@ -10,7 +10,7 @@ Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calc
 
 ***
 
-#**Aplicatia are la baza 3 mari tehnologii:**
+##**Aplicatia are la baza 3 mari tehnologii:**
 1. asignarea automata de adrese de retea pentru dispozitive(ceea ce elimină nevoia configurării serverului DHCP)
 
 Mecanismul primar utilizat pentru alocarea adreselor IP se bazeaza pe DHCP(dynamic host configuration protocol). Acest protocol a fost proiectat pentru a permite gazdelor sa gaseasca server-ul DHCP care va  furniza configurarile de retea necesare. Pentru a scapa de aceasta limitare (server-ul DHCP) se foloseste un sistem de auto-configurarea de adrese  care asigneaza un IP din spatiul de adrese 169.254.0.0/16. Inainte de asignarea adresei IP se va face o verificare ca aceasta sa nu existe deja in spatiul local.
@@ -27,7 +27,7 @@ mDNS (multicast DNS-Domain Name Server) sta la baza distributiei automate a host
 DNS-SD este folosit pentru a descoperi serviciile oferite de alte dispozitive din retea .
 
 ***
-#DNS - Domain Name System
+##DNS - Domain Name System
 
 Sistemul de nume de domeniu (DNS) este un sistem ierarhic si descentralizat pentru dispozitive, servicii sau alte resurse conectate la Internet sau la o retea privata(locala). Acesta asociaza fiecarei adrese IP un nume pentru a fi mai usor utilizate de catre utilizator. De fiecare data cand noi introducem in bara de cautare "www.google.com" de exemplu, DNS este cel care se ocupa de convertirea numelui in adresa specifica.
 
@@ -39,7 +39,7 @@ In structura sa interna, DNS foloseste o structura arborescenta pentru o gasire 
 
 ***
 
-#****mDNS (Multicast DNS)****
+##****mDNS (Multicast DNS)****
 
 mDNS isi propune sa rezolve problemele rezolvate de DNS, dar fara existenta unui server fizic local.
 
@@ -53,7 +53,7 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ***
 
-#DNS-SD (DNS Service Discovery)
+##DNS-SD (DNS Service Discovery)
 
 DNS-SD permite clienților să descopere o listă numită de instanțe de servicii și să rezolve aceste servicii în nume de gazdă folosind interogări DNS standard. Daca pentru mDNS intrebarea potrivita ar fi "cine" are numele x, pentru DNS-SD intrebarea ar fi "ce" servicii ofera x.
 Descoperire servicii prin DNS (DNS-SD) este un mod de a folosi standardul DNS de programare a interfețelor, serverelor, și a pachetelor de formare pentru a căuta servicii în rețea, doar ca la noi totul se rezuma in domeniul local.
@@ -68,7 +68,7 @@ Exemplu de utilizare a protocolului:
 
 ***
 
-#SRV - (Service Record)
+##SRV - (Service Record)
 
 O inregistrare SRV (SRV record) este o specificatie a datelor din DNS care defineste locatia, adică numele gazdei și numărul portului pentru serviciile specificate.
 
@@ -93,7 +93,7 @@ _sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.c
 
 
 ***
-#Implementări cunoscute pentru ZeroConfiguration
+##Implementări cunoscute pentru ZeroConfiguration
 
 Bonjour - Aplicație implementată de Apple ce realizează descoperire de servicii, asignare de adrese. Aceasta localizează dispozitive precum imprimante, calculatoare, și serviciile oferite de acestea într-o rețea locala folosind intrări de tip SRV specifice mDNS.
 
