@@ -86,3 +86,21 @@ _sip._tcp.example.com.   3600 IN    SRV 10       60     5060 bigbox.example.com.
 _sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.com.
 
 
+# Implementări cunoscute pentru ZeroConfiguration
+
+Bonjour - Aplicație implementată de Apple ce realizează descoperire de servicii, asignare de adrese. Aceasta localizează dispozitive precum imprimante, calculatoare, și serviciile oferite de acestea într-o rețea locala folosind intrări de tip SRV specifice mDNS.
+
+Avahi - reprezintă o implementare folosită pe sistemele de operare Linux. Avahi este preinstalat pe majoritatea sistemelor Linux și folosește mDNS și DNS-SD.
+
+Implementarea curenta de Windows 10 are suport nativ pentru mDNS si DNS-SD.
+
+
+# **Bibliografie: **
+
+https://en.wikipedia.org/wiki/Zero-configuration_networking
+https://www.cloudflare.com/learning/dns/what-is-dns/
+https://web.archive.org/web/20160103040954/http://www.isoc.org/inet2000/cdproceedings/3c/3c_3.htm#s15
+https://www.ionos.com/digitalguide/server/know-how/multicast-dns/
+https://support.dnsimple.com/articles/srv-record/
+https://www.oreilly.com/library/view/zero-configuration-networking/0596101007/ch01.html
+https://www.ibm.com/docs/en/snips/4.6.0?topic=networking-what-is-zero-configuration
