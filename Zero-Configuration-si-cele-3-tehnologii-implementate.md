@@ -10,7 +10,7 @@ Mecanismul primar utilizat pentru alocarea adreselor IP se bazeaza pe DHCP(dynam
 mDNS (multicast DNS-Domain Name Server) sta la baza distributiei automate a hostname-urilor. Protocolul mDNS peremite selectarea unui hostname din spatiul local, iar apoi difuzia acestui nume utilizand o adresa IP speciala (adresa de difuzie), permitand altor dispozitive din retea sa se conecteze la dansul prin nume si nu prin adresa IP.
 
 
-3. localizarea automata a serviciilor de retea(ex. printing devices) prin DNS-SD(DNS Service Discovery)
+## 3. localizarea automata a serviciilor de retea(ex. printing devices) prin DNS-SD(DNS Service Discovery)
 
 DNS-SD este folosit pentru a descoperi serviciile oferite de alte dispozitive din retea .
 
