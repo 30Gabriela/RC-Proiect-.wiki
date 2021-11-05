@@ -23,7 +23,7 @@ Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calc
    DNS-SD este folosit pentru a descoperi serviciile oferite de alte dispozitive din retea .
 
 
-# **DNS - Domain Name System**
+# DNS - Domain Name System
 
 Sistemul de nume de domeniu (DNS) este un sistem ierarhic si descentralizat pentru dispozitive, servicii sau alte resurse conectate la Internet sau la o retea privata(locala). Acesta asociaza fiecarei adrese IP un nume pentru a fi mai usor utilizate de catre utilizator. De fiecare data cand noi introducem in bara de cautare "www.google.com" de exemplu, DNS este cel care se ocupa de convertirea numelui in adresa specifica.
 
