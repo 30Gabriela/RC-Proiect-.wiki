@@ -23,7 +23,7 @@ Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calc
    DNS-SD este folosit pentru a descoperi serviciile oferite de alte dispozitive din retea .
 
 
-# DNS - Domain Name System
+# **DNS - Domain Name System**
 
 Sistemul de nume de domeniu (DNS) este un sistem ierarhic si descentralizat pentru dispozitive, servicii sau alte resurse conectate la Internet sau la o retea privata(locala). Acesta asociaza fiecarei adrese IP un nume pentru a fi mai usor utilizate de catre utilizator. De fiecare data cand noi introducem in bara de cautare "www.google.com" de exemplu, DNS este cel care se ocupa de convertirea numelui in adresa specifica.
 
@@ -47,7 +47,7 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ![mDNS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAla_Al-Fuqaha%2Fpublication%2F279177017%2Ffigure%2Fdownload%2Ffig2%2FAS%3A294441295335425%401447211683432%2FRequest-Response-in-mDNS-protocol.png&f=1&nofb=1)
 
-# DNS-SD 
+# **DNS-SD **
 
 DNS-SD permite clienților să descopere o listă numită de instanțe de servicii și să rezolve aceste servicii în nume de gazdă folosind interogări DNS standard. Daca pentru mDNS intrebarea potrivita ar fi "cine" are numele x, pentru DNS-SD intrebarea ar fi "ce" servicii ofera x.
 Descoperire servicii prin DNS (DNS-SD) este un mod de a folosi standardul DNS de programare a interfețelor, serverelor, și a pachetelor de formare pentru a căuta servicii în rețea, doar ca la noi totul se rezuma in domeniul local.
@@ -60,7 +60,7 @@ Exemplu de utilizare a protocolului:
 ![](https://images-ext-1.discordapp.net/external/mmv5ofARUfe2U_rWYhK4sLGq9e_ei5SiGin7xK5Q23o/https/www.researchgate.net/profile/Ala-Al-Fuqaha/publication/279177017/figure/fig3/AS%3A294441295335426%401447211683468/Discovering-print-service-by-DNS-SD.png)
 
 
-# SRV 
+# **SRV **
 
 O inregistrare SRV (SRV record) este o specificatie a datelor din DNS care defineste locatia, adică numele gazdei și numărul portului pentru serviciile specificate.
 
@@ -86,7 +86,7 @@ _sip._tcp.example.com.   3600 IN    SRV 10       60     5060 bigbox.example.com.
 _sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.com.
 
 
-# Implementări cunoscute pentru ZeroConfiguration
+# **Implementări cunoscute pentru ZeroConfiguration**
 
 Bonjour - Aplicație implementată de Apple ce realizează descoperire de servicii, asignare de adrese. Aceasta localizează dispozitive precum imprimante, calculatoare, și serviciile oferite de acestea într-o rețea locala folosind intrări de tip SRV specifice mDNS.
 
@@ -95,7 +95,7 @@ Avahi - reprezintă o implementare folosită pe sistemele de operare Linux. Avah
 Implementarea curenta de Windows 10 are suport nativ pentru mDNS si DNS-SD.
 
 
-# Bibliografie:
+# **Bibliografie:**
 
 https://en.wikipedia.org/wiki/Zero-configuration_networking
 https://www.cloudflare.com/learning/dns/what-is-dns/
