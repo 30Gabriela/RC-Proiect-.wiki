@@ -105,7 +105,7 @@ Avahi - reprezintă o implementare folosită pe sistemele de operare Linux. Avah
 Implementarea curenta de Windows 10 are suport nativ pentru mDNS si DNS-SD.
 
 
-# **Bibliografie:**
+# **Bibliografie**
 
 https://en.wikipedia.org/wiki/Zero-configuration_networking
 https://www.cloudflare.com/learning/dns/what-is-dns/
