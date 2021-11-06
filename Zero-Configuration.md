@@ -69,15 +69,25 @@ O intrare de tip SRV are forma:
 _service._proto.name. ttl IN SRV priority weight port target.
 
 service: numele serviciului dorit.
+
 proto: protocolul de transport pentru serviciul dorit; de obicei este TCP sau UDP.
+
 name: numele de domeniu unde această intrare este validă.
+
 ttl: câmp standard DNS time to live.
+
 IN: câmp standard DNS class (este mereu IN).
+
 SRV: tipul intrării (este mereu SRV).
+
 priority: prioritatea gazdei țintă, valoare mai mică înseamnă prioritate mai ridicată.
+
 weight: o valoare relativă pentru intrarile cu aceeași prioritate, o valoare mai mare în acest câmp reprezintă o șansă mai mare de a fi aleasă.
+
 port: portul TCP sau UDP unde serviciul va fi găsit.
+
 target: numele de gazdă al dispozitivului ce pune la dispoziție acel serviciu.
+
 
 Exemple de inregistrari SRV:
 
