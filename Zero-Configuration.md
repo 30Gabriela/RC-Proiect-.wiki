@@ -107,6 +107,22 @@ _sip._tcp.example.com.   3600 IN    SRV 10       60     5060 bigbox.example.com.
 _sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.com.
 
 
+# Structura aplicatiei
+Mod responder
+
+-Prin intermediul interfeței se va putea configura numele echipamentului (folosind domeniul .local)
+
+-Prin intermediul interfeței vor putea fi adăugate/șterse diferite servicii oferite (intrari de tip SRV)
+
+Mod resolver
+
+-Va putea determina adresa IP a unui echipament pe baza numelui din domeniul .local
+
+-Va putea determina toate serviciile disponibile pe un echipament
+
+-Va putea determina toate echipamentele din rețeaua locală care oferă un anumit serviciu
+
+
 # **Implementări cunoscute pentru Zero-Configuration**
 
 Bonjour - Aplicație implementată de Apple ce realizează descoperire de servicii, asignare de adrese. Aceasta localizează dispozitive precum imprimante, calculatoare, și serviciile oferite de acestea într-o rețea locala folosind intrări de tip SRV specifice mDNS.
