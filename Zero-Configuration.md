@@ -120,7 +120,9 @@ Prin intermediul interfeței vor putea fi adăugate/șterse diferite servicii of
 Mod resolver
 
 Va putea determina adresa IP a unui echipament pe baza numelui din domeniul .local
+
 Va putea determina toate serviciile disponibile pe un echipament
+
 Va putea determina toate echipamentele din rețeaua locală care oferă un anumit serviciu 
 
 ![](https://media.discordapp.net/attachments/515924480988807178/906578257778966588/253783170_316565813233372_1273613913720716154_n.png?width=240&height=400)
