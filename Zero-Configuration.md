@@ -46,6 +46,17 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ![mDNS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAla_Al-Fuqaha%2Fpublication%2F279177017%2Ffigure%2Fdownload%2Ffig2%2FAS%3A294441295335425%401447211683432%2FRequest-Response-in-mDNS-protocol.png&f=1&nofb=1)
 
+**Avantaje mDNS:**
+
+Multicast DNS este proiectat pentru rețelele mici cu scopul de a crește ușurința de utilizare a acestora. Utilizatorii pot conecta dispozitive în rețele LAN secrete fără probleme. Deoarece toate dispozitivele schimbă informații între ele prin adresele lor IP, nu trebuie stabilit niciun server sau director.
+
+**Dezavantaje mDNS:**
+
+Operarea ușoară, însă, este însoțită de unele dezavantaje. O problemă constă în procesul de multicast în sine. Deși este adevărat că protocolul încearcă să mențină traficul de rețea scăzut, computerele implicate trebuie să monitorizeze în mod constant rețeaua și să proceseze mesajele primite. Aceasta este o problema pentru puterea de procesare.
+
+În plus, alocarea numelor de gazdă este problematică. În principiu, se poate atribui liber un nume fiecărui dispozitiv cu condiția ca acesta să se termine cu „.local”. Acest lucru poate duce (cel puțin teoretic) ca doi participanți la rețea să fie reprezentați de același nume de gazdă. Dezvoltatorii mDNS nu au implementat în mod conștient o soluție pentru acest tip de scenariu. Pe de o parte, ei presupun că acest caz este rar; pe de altă parte, dubla desemnare ar putea fi intenționată.
+
+O altă problemă consta in faptul ca portul mDNS este deschis, deci reacționează și la interogările externe (prin Internet). Atacatorii cibernetici pot găsi aceste tipuri de servicii deschise și le pot folosi pentru atacuri. În plus, datele sensibile pot fi descoperite printr-un DNS multicast deschis. Atacatorii pot, în acest fel, să citească adresele Mac ale dispozitivelor conectate, de exemplu, și să folosească aceste informații pentru alte atacuri.
 
 # **DNS-SD**
 
