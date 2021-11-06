@@ -111,10 +111,12 @@ _sip._tcp.example.com.   3600 IN    SRV 10       20     5060 smallbox1.example.c
 Mod responder
 
 Prin intermediul interfeței se va putea configura numele echipamentului (folosind domeniul .local)
+
 Prin intermediul interfeței vor putea fi adăugate/șterse diferite servicii oferite (intrari de tip SRV) 
 
 ![](https://media.discordapp.net/attachments/515924480988807178/906578276649140224/253620707_566188274682804_6011935645993458865_n.png?width=237&height=400)
 ![](https://media.discordapp.net/attachments/515924480988807178/906578289588592640/253420467_937583990484985_1831639368710715255_n.png?width=809&height=92)
+
 Mod resolver
 
 Va putea determina adresa IP a unui echipament pe baza numelui din domeniul .local
