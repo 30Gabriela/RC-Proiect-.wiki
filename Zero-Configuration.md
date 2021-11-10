@@ -71,6 +71,18 @@ Exemplu de utilizare a protocolului:
 ![](https://images-ext-1.discordapp.net/external/mmv5ofARUfe2U_rWYhK4sLGq9e_ei5SiGin7xK5Q23o/https/www.researchgate.net/profile/Ala-Al-Fuqaha/publication/279177017/figure/fig3/AS%3A294441295335426%401447211683468/Discovering-print-service-by-DNS-SD.png)
 
 
+***
+
+# STRUCTURA PACHETELOR DE DATE UTILIZATE
+
+mDNS este un serviciu zero-configuration, care utilizează aceleași interfețe de programare, formate de pachete și semantică de operare ca și DNS-ul. A fost proiectat să funcționeze fie ca protocol de sine stătător, fie compatibil cu serverele DNS.
+
+Toate pachetele DNS au urmatoarea structura:
+![](https://imgur.com/a/oziywDB)
+
+***
+
+
 # **SRV**
 
 O inregistrare SRV (SRV record) este o specificatie a datelor din DNS care defineste locatia, adică numele gazdei și numărul portului pentru serviciile specificate.
