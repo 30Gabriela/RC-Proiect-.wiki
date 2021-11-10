@@ -107,11 +107,29 @@ Structura header-ului:
 * QDCOUNT - un întreg pe 16 biți care specifică numărul de intrări din secțiunea de întrebări. Ar trebui setat pe 1 indicând că exista doar o intrebare.
 * ANCOUNT - un întreg pe 16 biți care specifică numărul de înregistrări din raspuns. Se va seta pe 0 indicând că nu se furnizeaza nici un răspuns.
 * NSCOUNT - un întreg pe 16 biți care specifică numărul de înregistrări din serverul de nume din secțiunea înregistrărilor autorizate. Se va seta pe 0.
-* ARCOUNT un întreg pe  16 biți care specifică numărul de înregistrări din sectiunea aditionala de inregistrari. Se va seta pe 0.
+* ARCOUNT - un întreg pe  16 biți care specifică numărul de înregistrări din sectiunea aditionala de inregistrari. Se va seta pe 0.
+
+## DNS Questions
+
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/254667600_2750237978607601_5162165304911801039_n.png?_nc_cat=110&ccb=1-5&_nc_sid=aee45a&_nc_ohc=2Nll6-CE3gQAX8eEazl&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=953e1f7ebeacbe751cb190e8d879fe1f&oe=61B07EF0)
+
+* QNAME - Un nume de domeniu reprezentat ca o secvență de etichete; fiecare eticheta reprezinta unul dintre subsirurile separate de puncte dintr-un nume de domeniu complet. Lista de etichete este terminata cu un singur octet nul, reprezentand „radacina” DNS-ului.
+* QTYPE -  2 octeți care specifică tipul interogării.  ( 0x0001 – a record (host address))
+* QCLASS - 2 octeți care specifică clasa interogării. (0x0001 – adrese IP)
+
+## DNS Answers
+
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/254956236_191176276520463_6567501653464961013_n.png?_nc_cat=100&ccb=1-5&_nc_sid=aee45a&_nc_ohc=cXXSstS7qN4AX95Qd-x&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=83698c5c402675fd31ddccf3312e2556&oe=61B0C337)
+
+* NAME - numele nodului caruia ii apartine inregistrarea
+* TIP - Acest câmp specifică semnificația datelor din câmpul RDATA.  (0x0001 – a record, 0x0002- name servers)
+* CLASS - specifică clasa datelor din câmpul RDATA. (pentru adrese IP se foloseste 0x0001)
+* TTL - Numărul de secunde în care rezultatele ar trebui stocate în cache.
+* RDLENGTH - Lungimea câmpului RDATA.
+* RDATA – informatiile din raspuns (the data of the response). (daca type este 0x0001, atunci in RDATA este o adresa IP pe 4 octeti; daca type este 0x0002, acesta va contine numele server-ului)
 
 
 ***
-
 
 # **SRV**
 
