@@ -82,7 +82,7 @@ Exemplu de utilizare a protocolului:
 
 ***
 
-# STRUCTURA PACHETELOR DE DATE UTILIZATE
+# Structura pachetelor de date utilizate
 
 mDNS este un serviciu zero-configuration, care utilizează aceleași interfețe de programare, formate de pachete și semantică de operare ca și DNS-ul. A fost proiectat să funcționeze fie ca protocol de sine stătător, fie compatibil cu serverele DNS.
 
@@ -136,6 +136,7 @@ Structura header-ului:
 * TTL - Numărul de secunde în care rezultatele ar trebui stocate în cache.
 * RDLENGTH - Lungimea câmpului RDATA.
 * RDATA – informatiile din raspuns (the data of the response). (daca type este 0x0001, atunci in RDATA este o adresa IP pe 4 octeti; daca type este 0x0002, acesta va contine numele server-ului)
+
 
 
 ***
