@@ -34,7 +34,7 @@ In primii ani ai Internet-ului, numarul de adrese utilizate era destul de restra
 In structura sa interna, DNS foloseste o structura arborescenta pentru o gasire mai rapida.
 
 
-# **mDNS (Multicast DNS)**
+# mDNS (Multicast DNS)
 
 mDNS isi propune sa rezolve problemele rezolvate de DNS, dar fara existenta unui server fizic local.
 
@@ -46,11 +46,13 @@ mDNS functioneaza doar pentru numele de gazdă cu terminația .local. Numele de 
 
 ![mDNS](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAla_Al-Fuqaha%2Fpublication%2F279177017%2Ffigure%2Fdownload%2Ffig2%2FAS%3A294441295335425%401447211683432%2FRequest-Response-in-mDNS-protocol.png&f=1&nofb=1)
 
-**Avantaje mDNS:**
+## Avantaje mDNS:
 
-Multicast DNS este proiectat pentru rețelele mici cu scopul de a crește ușurința de utilizare a acestora. Utilizatorii pot conecta dispozitive în rețele LAN secrete fără probleme. Deoarece toate dispozitivele schimbă informații între ele prin adresele lor IP, nu trebuie stabilit niciun server sau director.
+* Administrarea sau configurarea sistemului mDNS nu este necesară.
+* mDNS este proiectat pentru rețelele mici cu scopul de a crește ușurința de utilizare a acestora. Utilizatorii pot conecta dispozitive în rețele LAN secrete fără probleme. 
+* Deoarece toate dispozitivele schimbă informații între ele prin adresele lor IP, nu trebuie stabilit niciun server sau director.
 
-**Dezavantaje mDNS:**
+## Dezavantaje mDNS:
 
 Operarea ușoară, însă, este însoțită de unele dezavantaje. O problemă constă în procesul de multicast în sine. Deși este adevărat că protocolul încearcă să mențină traficul de rețea scăzut, computerele implicate trebuie să monitorizeze în mod constant rețeaua și să proceseze mesajele primite. Aceasta este o problema pentru puterea de procesare.
 
