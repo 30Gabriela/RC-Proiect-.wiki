@@ -6,7 +6,7 @@ Un administrator de retea este cel care se ocupa de configurarea retelei si a ca
 Prima implementare a fost dezvoltata in 1980 de catre compania Apple pentru calculatoarele sale Macintosh. Pentru prima data se putea realiza o conectare la retea in mod automat pentru a usura utilizarea unei imprimante, network camera si sharing music, insa aceasta implementare nu folosea mDNS si DNS-SD.
 
 
-# **Cele 3 tehnologii necesare implementarii Zero-Configuration:**
+# **Cele 3 tehnologii necesare implementarii Zero-Configuration**
 1. Asignarea automata de adrese de retea pentru dispozitive(ceea ce elimină nevoia configurării serverului DHCP)
 
    Mecanismul primar utilizat pentru alocarea adreselor IP se bazeaza pe DHCP(dynamic host configuration protocol). Acest protocol a fost proiectat pentru a permite gazdelor sa gaseasca server-ul DHCP care va  furniza configurarile de retea necesare. Pentru a scapa de aceasta limitare (server-ul DHCP) se foloseste un sistem de auto-configurarea de adrese  care asigneaza un IP din spatiul de adrese 169.254.0.0/16. Inainte de asignarea adresei IP se va face o verificare ca aceasta sa nu existe deja in spatiul local.
