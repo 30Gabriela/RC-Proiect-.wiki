@@ -81,6 +81,35 @@ Toate pachetele DNS au urmatoarea structura:
 
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/251961456_2029281903886997_7387024471973080653_n.png?_nc_cat=108&ccb=1-5&_nc_sid=aee45a&_nc_ohc=R6TIbJExAMgAX-rUVE5&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=87c544d48df130c409e8d785ca60c140&oe=61AF7CDF)
 
+## Header 
+* descrie tipul de pachet și ce câmpuri sunt conținute în pachet.
+* cererile/interogarile și răspunsurile au acelasi format pentru header.
+
+Structura header-ului:
+
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/255110630_7121056111253662_1143867956840462311_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=tmmivgHtYP4AX8vEA6V&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=046befb66de10d162ad80a25ec315c33&oe=61B21D1D)
+
+* ID – identificator pentru orice cerere generata (pe 16 biti); in general are valoarea 1337; poate fi folosit de requester pentru raspunsurile la cereri care sosesc mai tarziu
+* QR – bitul care specifica daca este o cerere(0) sau un raspuns(1)
+* OPCODE – specifica tipul cererii(4 biti); cererile standard au valoarea 0
+* AA (Authoritive Answer) – se foloseste doar in raspunsuri si specifica daca name server este o autoritate pentru domain name in cerere
+* TR (TrunCation) – specifica daca mesajul a fost trunchiat; daca se primeste un raspuns trunchiat, se va genera o eroare
+* RD (Recursion Desired) – pentru cererile recursive are valoarea 1
+* RA (Recursion Available) – acest bit este setat sau sters intr-un raspuns si indica daca name server suporta cereri recursive
+* Z – are valoarea 0 in general
+* RCODE (Response Code) – un camp pe 4 biti care face parte din raspuns, fiecare valoare insemnand altceva:
+> * 0 - Nici o condiție de eroare
+> * 1 - Eroare de format - Serverul de nume nu a putut interpreta interogarea.
+> * 2 - Eroare server - Serverul de nume nu a putut procesa această interogare din cauza unei probleme cu serverul de nume.
+> * 3 - Eroare de nume - Semnificativ numai pentru răspunsurile de la un server de nume autorizat, acest cod înseamnă că numele de domeniu la care se face referire în interogare nu există.
+> * 4 - Neimplementat - Serverul de nume nu acceptă tipul de interogare solicitat.
+> * 5 - Refuz- Serverul de nume refuză să efectueze operația specificata.
+* QDCOUNT - un întreg pe 16 biți care specifică numărul de intrări din secțiunea de întrebări. Ar trebui setat pe 1 indicând că exista doar o intrebare.
+* ANCOUNT - un întreg pe 16 biți care specifică numărul de înregistrări din raspuns. Se va seta pe 0 indicând că nu se furnizeaza nici un răspuns.
+* NSCOUNT - un întreg pe 16 biți care specifică numărul de înregistrări din serverul de nume din secțiunea înregistrărilor autorizate. Se va seta pe 0.
+* ARCOUNT un întreg pe  16 biți care specifică numărul de înregistrări din sectiunea aditionala de inregistrari. Se va seta pe 0.
+
+
 ***
 
 
