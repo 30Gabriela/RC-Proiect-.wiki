@@ -78,7 +78,8 @@ Exemplu de utilizare a protocolului:
 mDNS este un serviciu zero-configuration, care utilizează aceleași interfețe de programare, formate de pachete și semantică de operare ca și DNS-ul. A fost proiectat să funcționeze fie ca protocol de sine stătător, fie compatibil cu serverele DNS.
 
 Toate pachetele DNS au urmatoarea structura:
-![](https://imgur.com/a/oziywDB)
+
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/251961456_2029281903886997_7387024471973080653_n.png?_nc_cat=108&ccb=1-5&_nc_sid=aee45a&_nc_ohc=R6TIbJExAMgAX-rUVE5&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=87c544d48df130c409e8d785ca60c140&oe=61AF7CDF)
 
 ***
 
