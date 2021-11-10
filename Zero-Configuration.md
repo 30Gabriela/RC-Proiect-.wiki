@@ -73,6 +73,13 @@ Exemplu de utilizare a protocolului:
 
 ***
 
+# DNS vs mDNS protocol
+
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/254129709_586606009230780_1621542021689276489_n.png?_nc_cat=101&ccb=1-5&_nc_sid=aee45a&_nc_ohc=AzhMHEhMuesAX8ODv35&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=fe78adcb59bf90e0fa6ec7704a96d1bc&oe=61B178A1)
+
+
+***
+
 # STRUCTURA PACHETELOR DE DATE UTILIZATE
 
 mDNS este un serviciu zero-configuration, care utilizează aceleași interfețe de programare, formate de pachete și semantică de operare ca și DNS-ul. A fost proiectat să funcționeze fie ca protocol de sine stătător, fie compatibil cu serverele DNS.
@@ -205,3 +212,5 @@ https://www.ionos.com/digitalguide/server/know-how/multicast-dns/
 https://support.dnsimple.com/articles/srv-record/
 https://www.oreilly.com/library/view/zero-configuration-networking/0596101007/ch01.html
 https://www.ibm.com/docs/en/snips/4.6.0?topic=networking-what-is-zero-configuration
+https://www.rfwireless-world.com/Terminology/DNS-vs-mDNS.html
+https://courses.cs.duke.edu//fall16/compsci356/DNS/DNS-primer.pdf
