@@ -138,7 +138,6 @@ Structura header-ului:
 * RDATA – informatiile din raspuns (the data of the response). (daca type este 0x0001, atunci in RDATA este o adresa IP pe 4 octeti; daca type este 0x0002, acesta va contine numele server-ului)
 
 
-
 ***
 
 # **SRV**
