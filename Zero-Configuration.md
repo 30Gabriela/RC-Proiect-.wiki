@@ -63,7 +63,7 @@ O altă problemă consta in faptul ca portul mDNS este deschis, deci reacționea
 # **DNS-SD**
 
 DNS-SD permite clienților să descopere o listă numită de instanțe de servicii și să rezolve aceste servicii în nume de gazdă folosind interogări DNS standard. Daca pentru mDNS intrebarea potrivita ar fi "cine" are numele x, pentru DNS-SD intrebarea ar fi "ce" servicii ofera x.
-Descoperire servicii prin DNS (DNS-SD) este un mod de a folosi standardul DNS de programare a interfețelor, serverelor, și a pachetelor de formare pentru a căuta servicii în rețea, doar ca la noi totul se rezuma in domeniul local.
+
 
 Cerințele de descoperire a serviciilor includ capacitatea clienților de a gasi servicii fără a fi nevoie de o configurare prealabilă sau de a fi prezent vreun server de „descoperire a serviciului”. Interogările sunt trimise prin multicast de către clienți pentru a descoperi serverele din rețea. Răspunsurile trebuie să fie rapide (adică, după o întârziere acceptabil de scurtă după emiterea unei cereri). Protocolul de descoperire a serviciului nu trebuie să provoace comportamente nescalabile (acesta este un risc real, deoarece multe protocoale existente de descoperire a serviciilor necesită o cantitate excesivă de resurse de rețea).
 
